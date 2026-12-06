@@ -1,9 +1,37 @@
-# Online sales analysis
-This project is a simple online sales managment system created in Python. 
-It allows products to be created and managed.
+# Online Sales Management System
 
-..class Product will help us see what are the products, their price and quantity
-..class ProtuctManager has functions that display, calculate, add and remove products.
-..class Cart has functions for adding products, calculating total price of the cart and display info about the cart.
+A Python-based project demonstrating object-oriented programming (OOP) through product management, inventory tracking, and shopping cart functionality.
 
-.. the main functionality for adding/removing products, inventory value, adding products to cart, cart total, displaying contents.
+## Features
+
+- Create, add and remove products
+- Display product information
+- Calculate total inventory value
+- Add products to a shopping cart
+- Calculate the total cart price
+- Display shopping cart contents
+
+## Project Structure
+
+- `product.py` - Product class and attributes
+- `product_manager.py` - Product and inventory management
+- `cart.py` - Shopping cart functionality
+- `main.py` - Main program execution
+
+## Technologies and Concepts
+
+- Python
+- Object-Oriented Programming (OOP)
+- Classes and methods
+- Modular programming
+- Inventory management
+
+## How to Run
+
+Run the main Python file:
+
+    python main.py
+
+## Project Purpose
+
+Developed as part of my Python programming education at ITAcademy to demonstrate practical object-oriented programming skills.
