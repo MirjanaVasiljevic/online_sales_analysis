@@ -18,7 +18,7 @@ manager.new_product(product1)
 manager.new_product(product2)
 manager.new_product(product3)
 manager.remove_product("Charger")
-manager.diplay_products()
+manager.display_products()
 print(f"Total inventory value: {manager.total_value()}")
 
 cart = Cart()
